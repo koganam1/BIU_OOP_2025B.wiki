@@ -156,7 +156,7 @@ In this last example, we make use of the `java.util.Map` interface for mapping k
 
 In the first part, we begin with a simple interface called `Expression`:
 
-This interface uses Java generics and the java.util.Map interface.
+This interface uses [java generics](https://github.com/koganam1/BIU_OOP_2025B/wiki/Generics) and the [java.util.Map](https://github.com/koganam1/BIU_OOP_2025B/wiki/Map) interface.
 
 ```java
 public interface Expression {
