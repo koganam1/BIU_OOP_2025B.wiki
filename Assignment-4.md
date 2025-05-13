@@ -1,14 +1,18 @@
 *Due Date: 20.5.25*
 ## Logical Expressions, Nand and Nor Logic and Logical Simplification
 
+## **Remember to read the _notes_ at the bottom before you start working on this assignment, and _what to submit_ at the end**
+
 In this assignment we will put aside our game for a little while, and delve instead
 into the magical world of logics. We will implement a system that can represent
 nested logical expressions that include variables, evaluate their values
 for specific variable assignments, convert them, and simplify the results.
 
 In doing so we will work in a recursive framework, see some more examples of
-polymorphism, and practice the use of inheritance and class hierarchies for
+polymorphism*, and practice the use of inheritance and class hierarchies for
 sharing common code.
+
+* Polymorphism -  allows objects to be treated as instances of their parent class.
 
 We supply this [build.xml](https://github.com/HodyahAdler/BIU_OOP_winter2024/blob/main/ass4/build.xml) for the assignment.
 
