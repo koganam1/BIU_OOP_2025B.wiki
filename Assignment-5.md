@@ -28,7 +28,7 @@ By this point, your project probably has a non-trivial number of classes. we wan
 For example, in your project you could have separate packages for classes that are related to the geometry primitives (Point, Circle, Rectangle), the collision detection part, the different sprites, and so on.
 
 You can learn more about the Java packaging mechanism [here](http://docs.oracle.com/javase/tutorial/java/package/index.html).
-You should also take a look at [our guide for organizing your code with packages](https://github.com/HodyahAdler/BIU_OOP_winter2024/blob/main/ass5/Organizing-your-code-with-packages.md.txt) for understanding what should be the full structure of your project.
+You should also take a look at [our guide for organizing your code with packages](https://github.com/koganam1/BIU_OOP_2025B/blob/main/ass5/Organizing-your-code-with-packages.md.txt) for understanding what should be the full structure of your project.
 
 
 When using packages the use of `*.java` in the compilation command is no longer enough. To avoid listing all the java files manually, the compiler provides a way to get the list of files it needs to compile from a file.
@@ -296,7 +296,7 @@ Since the game has only one level, it should exit when the level ends (right aft
 
 We would like to display the scores at the top of the screen, similar to the following screenshot:
 
-![score](https://github.com/HodyahAdler/BIU_OOP_winter2024/blob/main/ass5/score.png)
+![score](https://github.com/koganam1/BIU_OOP_2025B/blob/main/ass5/score.png)
 
 Displaying a score is achieved by creating a sprite called `ScoreIndicator` which will be in charge of displaying the current score. The ScoreIndicator will hold a reference to the scores counter, and will be added to the game as a sprite positioned at the top of the screen.
 
@@ -306,7 +306,7 @@ Run a game and verify that the score is displayed and updated correctly. Moreove
 
 ## What to submit
 
-For this assignment we will use this [build.xml](https://github.com/HodyahAdler/BIU_OOP_winter2024/blob/main/ass5/build.xml).
+For this assignment we will use this [build.xml](https://github.com/koganam1/BIU_OOP_2025B/blob/main/ass5/build.xml).
 
 The `run` target will run the main in the `Ass5Game` class (this class corresponds to the `Ass3Game` class from assignment 3).
 `Ass5Game` should reside in the default package, namely, directly under `src`.
