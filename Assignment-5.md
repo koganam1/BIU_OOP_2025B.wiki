@@ -3,8 +3,8 @@
 # Block Removal, Lives and Scores
 
 ## General Details
-T.A. in Charge of this Exercise: Itay Shedlezki
-Submission Date: 10.06.25
+**T.A. in Charge of this Exercise:** Itay Shedlezki\
+**Submission Date:** 10.06.25
 
 ## Introduction
 
