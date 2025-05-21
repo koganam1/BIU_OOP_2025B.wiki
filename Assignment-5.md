@@ -304,6 +304,19 @@ Notice how value of the scores counter is updated by the ScoreTrackingListener a
 
 Run a game and verify that the score is displayed and updated correctly. Moreover, check that blocks are removed when the ball's color is different from the block's color. Finally, check that the ball changes color after contact (when the ball & block color are different) and ignores every block of the same color (doesn't remove it).
 
+### Displaying the Final Score
+
+Since the GUI closes immediately when the game ends, we want to inform the user of their final score by printing it to the console.
+
+At the end of the game—either when the player completes the level by clearing all blocks or loses all their balls—print the appropriate message to the console after closing the GUI:
+
+- If the player completes the level:  
+  `You Win!\nYour score is: XX`
+
+- If the player loses:  
+  `Game Over.\nYour score is: XX`
+
+
 ## What to submit
 
 For this assignment we will use this [build.xml](https://github.com/koganam1/BIU_OOP_2025B/blob/main/ass5/build.xml).
