@@ -121,7 +121,7 @@ public class Block implements Collidable, Sprite, HitNotifier {
 
    // ... implementation
 
-   private notifyHit(Ball hitter) {
+   private void notifyHit(Ball hitter) {
       // Make a copy of the hitListeners before iterating over them.
       List<HitListener> listeners = new ArrayList<HitListener>(this.hitListeners);
       // Notify all listeners about a hit event:
