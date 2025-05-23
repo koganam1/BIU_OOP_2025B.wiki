@@ -358,9 +358,7 @@ Each printing should be performed on its own line, do not add extra text, and do
 ```java
 ((x & y) ^ T)
 true
-((x A y) A (y A x))
-(((x V x) V (y V y)) V (x V y))
-x
+ (~(x & y))
 ```
 
 
