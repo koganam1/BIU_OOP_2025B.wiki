@@ -183,11 +183,11 @@ We start by adding a `Counter` that keeps track of the number of remained blocks
 ```java
 public class Counter {
    // add number to current count.
-   void increase(int number);
+   public void increase(int number);
    // subtract number from current count.
-   void decrease(int number);
+   public void decrease(int number);
    // get current count.
-   int getValue();
+   public int getValue();
 }
 ```
 
