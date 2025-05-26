@@ -308,7 +308,7 @@ Run a game and verify that the score is displayed and updated correctly. Moreove
 
 Since the GUI closes immediately when the game ends, we want to inform the user of their final score by printing it to the console.
 
-At the end of the game—either when the player completes the level by clearing all blocks or loses all their balls—print the appropriate message to the console **before** closing the GUI:
+At the end of the game—either when the player completes the level by clearing all blocks or loses all their balls—print the appropriate message to the console before closing the GUI:
 
 - If the player completes the level:  
   `You Win!\nYour score is: XX`
