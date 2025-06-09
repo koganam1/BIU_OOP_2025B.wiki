@@ -15,6 +15,9 @@ The **allowed board size** ranges from **3 to 10 (inclusive)**. The game must su
 
 Once a game is finished (with either a player winning or a tie), the players can choose to **start another game** or **quit**.
 
+<img src="https://github.com/koganam1/BIU_OOP_2025B/blob/main/ass6_tdd/1.png" alt="" width="1000"/>
+<img src="https://github.com/koganam1/BIU_OOP_2025B/blob/main/ass6_tdd/2.png" alt="Alt Text" width="750"/>
+
 ---
 
 ## Part 1 – Understanding the Code and Write UML
