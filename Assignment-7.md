@@ -243,6 +243,6 @@ When you reveal all the non-bombed cells:
 
 ## Submission Guidelines
 - For this exercise, Checkstyle will not be applied. You will not be penalized for spacing, brace placement, or other style-guide deviations.
-- Submit all your code including the main.py file under a zipped file named ass7.zip. Please submit your project in the matching submission slot - ex-7-windows for Windows builds and ex-7-linux for macOS/Linux builds.
+- Submit all your code including the main.py file under a zipped file named ass7.zip. Please submit your project in the matching submission slot - ass7_win for Windows builds and ass7_linux for macOS/Linux builds.
 
 # Good Luck!
