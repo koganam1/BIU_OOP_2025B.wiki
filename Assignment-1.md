@@ -100,10 +100,13 @@ You can perform some sanity-checks for your code using our provided [GeometryTes
 ### Notes & Edge cases
 
 * If there are infinite intersection points (including cases of inclusion):
-   'intersectionWith' function will return null
-   'isIntersecting' function will return true
+   'intersectionWith' function will return null, and 'isIntersecting' function will return true.
 
 * Lines are defined as equal if they are the same visually - that is, even if the starting point of one line is the end of another line & vice versa, they are considered equal.
+More formally, lines l1 and l2 are equal if and only if
+(l1.start = l2.start and l1.end = l2.end)
+or
+(l1.start = l2.end and l1.end = l2.start)
 
 * As you learned in Introduction To Computer Science, computers' representation of numbers are finite and thus not completely accurate. Therefore, it is common to compare doubles using a threshold. You can read more about it in google, and see the usage of it in the [GeometryTester](https://github.com/koganam1/BIU_OOP_2025B/blob/main/ass1/GeometryTester.java) class. 
 
