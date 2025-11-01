@@ -101,7 +101,7 @@ You can perform some sanity-checks for your code using our provided [GeometryTes
 
 For this part, you need to submit the code for the `Point` and `Line` classes (and any additional classes you may write).
 
-Note that no `run` target in the `build.xml` correspond to this task.
+Note that there is no `run` target in the `build.xml` file for this assignment.
 
 ### Notes & Edge cases
 
