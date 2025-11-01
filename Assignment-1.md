@@ -212,7 +212,7 @@ Hints:
 If your intersection points are not correct, you may want to debug the Line class some more!
 
 ### What to submit?
-You should include all the relevant classes. The `run2` target in the `build.xml` would run the drawing code, which should reside in a class called `AbstractArtDrawing`.
+You should include all the relevant classes. The `run2` target in the `build.xml` would run the drawing code, which should reside in a class called `AbstractArtDrawing`. Please follow carefully the submission instruction page.
 
 (all tasks, including this one, will be submitted in the same zip file.)
 In the final submission, you should have 10 lines, and the screen size should be a reasonable size (e.g, 800x600). 
