@@ -8,7 +8,7 @@ We supply this [build.xml](https://github.com/koganam1/BIU_OOP_2025B/blob/main/a
 Recommendation: Read the entire assignment before you start writing it.
 
 ## Important Note
-In this course, your plan should simply work. Just like real programmers, you need to think about odd edge cases that might occur - **nothing should cause your program to crash**. It is your responsibility to deal with these edge cases.
+In this course, your program should simply work. Just like real programmers, you need to think about odd edge cases that might occur - **nothing should cause your program to crash**. It is your responsibility to deal with these edge cases.
 
 Open your mind - in this assignment (and the following assignments), we provide you with some classes and methods which are **obligatory** in your implementation; but it is very likely that you need to implement other classes and methods to complete the assignment. Good design is key to your success in these assignments.
 
