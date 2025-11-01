@@ -97,12 +97,6 @@ You can find some hints about how to calculate the intersection between two line
 ### Testing your code
 You can perform some sanity-checks for your code using our provided [GeometryTester](https://github.com/koganam1/BIU_OOP_2025B/blob/main/ass1/GeometryTester.java) class.
 
-### What to submit?
-
-For this part, you need to submit the code for the `Point` and `Line` classes (and any additional classes you may write).
-
-Note that there is no `run` target in the `build.xml` file for this assignment.
-
 ### Notes & Edge cases
 
 * If there are infinite intersection points (including cases of inclusion):
@@ -218,7 +212,7 @@ Hints:
 If your intersection points are not correct, you may want to debug the Line class some more!
 
 ### What to submit?
-For this task, you should include all the relevant classes. The `run2` target in the `build.xml` would run the drawing code, which should reside in a class called `AbstractArtDrawing`.
+You should include all the relevant classes. The `run2` target in the `build.xml` would run the drawing code, which should reside in a class called `AbstractArtDrawing`.
 
 (all tasks, including this one, will be submitted in the same zip file.)
 In the final submission, you should have 10 lines, and the screen size should be a reasonable size (e.g, 800x600). 
@@ -248,21 +242,17 @@ with at least the functionality and methods as described above.
 
 
 Your `build.xml` includes the targets `compile` to compile everything, 
-`clean` to delete the bin folder, `check` to run the checkstyle and `run-gui-example`, `run1`, `run2`, as described above. 
-
+`clean` to delete the bin folder, `check` to run the checkstyle and `run-gui-example`, `run2`, as described above. 
 
 You do not need to include the file biuoop.jar, and can assume it is available in the same directory as `build.xml`.
 
-**Make sure you submit the assignment according to the submission instructions. **
-**Run the task on the university's servers (for example, with Mobax) and on the CMD and make sure that it runs with the running command outside your workspace with the folder you're actually submitting. **
+Remember to test your code on the university's servers (using Mobax, for instance). 
 
 ## Several End Notes
 
-* Open your mind - in this assignment (and others to come), we provide you with some classes and methods that are **obligatory** in your implementation, but it is very likely that you need to implement other classes and methods to make the job right. Good design is a key to your success in the course assignments.
-* You are welcome to search the web for technical issues, mathematical or programming questions, and pretty much everything. Use it. Google will be your mentor for all your professional life. (The only thing you can't do is copy code from published solutions, but you can re-write the same ideas in your own code).
-* As (almost) all the following assignments will be built on top of this one (especially the `Line` and `Ball` classes), it is important you test them as much as you can. You'll get feedback on the assignment, but a 100 score does **not** guarantee that you don't have bugs, which you might only be aware of during the following assignments.    
+* Open your mind - in this assignment (and others to come), we provide you with some classes and methods that are **obligatory** in your implementation, but you likely need to implement other classes and methods to make the job right. Good design is a key to your success in the course assignments.
+* You are welcome to search the web for technical issues, mathematical or programming questions, and pretty much everything. Use it. Google will be your mentor for all your professional life. (The only thing you can't do is copy code from published solutions, but you can rewrite the same ideas in your own code).
+* As (almost) all the following assignments will be built on top of this one (especially the `Line` and `Ball` classes), test them as much as you can. You'll get feedback on the assignment, but a 100 score does **not** guarantee that you don't have bugs, which you might only be aware of during the following assignments.    
 * You are not allowed to use the `java.awt.geom.Line2D` class.
-* Think about which cases can be problematic in your code and how you deal with them
-
 
 Good Luck!
