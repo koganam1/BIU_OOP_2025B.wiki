@@ -224,7 +224,6 @@ In the final submission, you should have 10 lines, and the screen size should be
 * Your code must draw **10 lines**.
 
 
-
 ## A note on checkstyle
 
 For this assignment, because you do not know better yet, it is OK to have the checkstyle error: 
@@ -253,6 +252,6 @@ Remember to test your code on the university's servers (using Mobax, for instanc
 * Open your mind - in this assignment (and others to come), we provide you with some classes and methods that are **obligatory** in your implementation, but you likely need to implement other classes and methods to make the job right. Good design is a key to your success in the course assignments.
 * You are welcome to search the web for technical issues, mathematical or programming questions, and pretty much everything. Use it. Google will be your mentor for all your professional life. (The only thing you can't do is copy code from published solutions, but you can rewrite the same ideas in your own code).
 * As (almost) all the following assignments will be built on top of this one (especially the `Line` and `Ball` classes), test them as much as you can. You'll get feedback on the assignment, but a 100 score does **not** guarantee that you don't have bugs, which you might only be aware of during the following assignments.    
-* You are not allowed to use the `java.awt.geom.Line2D` class.
+* In this assignment you can use any java built-in packages you want, except the `java.awt.geom.Line2D` class.  
 
 Good Luck!
