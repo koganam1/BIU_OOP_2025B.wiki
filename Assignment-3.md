@@ -9,14 +9,12 @@ You created a Ball object that bounces around the screen, changing direction
 as it hits the boundaries.
 
 The Ball is the first component of our Arkanoid game.
-In this assignment you will build two additional components: `Block`, which are obstacles that appear on the screen, and `Paddle` which represents the "player" & is controlled
-by the keyboard. When the ball hits either the a block or the paddle, it will change
-its direction. In this assignment, the blocks will remain on the screen after being hit --
-we will deal with block removal in future assignments.
+In this assignment, you will build two additional components: `Block`, which are obstacles that appear on the screen, and `Paddle`, which represents the "player" and is controlled by the keyboard. When the ball hits either the block or the paddle, it will change
+its direction. In this assignment, the blocks will remain on the screen after being hit. We will handle block removal in future assignments.
 
-A new Object-oriented construct we will use are Interfaces.
+A new Object-oriented construct we will use is Interfaces.
 
-In this assignment, you will create many classes/methods and the project is starting to grow.
+In this assignment, you will create many classes/methods, and the project is starting to grow.
 It's a good time to apply what we learnt in class about testing your code, the earlier the better.
 
 We supply this [build.xml](https://github.com/koganam1/BIU_OOP_2025B/blob/main/ass3/build.xml) for the assignment.
@@ -112,8 +110,7 @@ public class Line {
 }
 ```
 
-When creating `Rectangle` and implementing its method, keep in mind that
-you can use functionality created in the previous assignment to make your
+When creating `Rectangle` and implementing its method, keep in mind that you can use functionality created in the previous assignment to make your
 life easier.
 
 ### The Collidable interface
@@ -122,9 +119,9 @@ The `Collidable` interface will be used by things that can be collided with.
 In this assignment, this means the `Block`s and the `Paddle` (in order for the ball to bounce from
 the edges of the screen, we will place large blocks there).
 What do we need to know about things we may collide with? First, we need to know
-their location and size (to know if we are colliding with it or not). Second, we need
+their location and size (to know if we are colliding with them or not). Second, we need
 to know what happens when the collision occurs.
-In our world, everything that we can collide into is rectangular. Thus, the location
+In our world, everything that we can collide with is rectangular. Thus, the location
 and size will be specified using a Rectangle.
 The Collidable interface is the following:
 
@@ -145,14 +142,14 @@ public interface Collidable {
 So we have an interface, but we cannot create objects out of it! We know that `Block` is going
 to be something we collide into, so let's start there.
 This will be a good time to implement a `Block` class implementing the `Collidable` interface.
-For now, it is enough to implement only these methods, we will add more methods later.
+For now, it is enough to implement only these methods; we will add more methods later.
 
 Reminder, in the previous assignment, when the ball hits the screen border, its velocity was updated
 according to the border type. A collision to the right/left border should change the horizontal
 direction and a collision to the top/bottom border should change the vertical direction of the
 velocity.
 
-Now we have introduced the `Block` class, we don't have collision with the screen border anymore,
+Now that we have introduced the `Block` class, we don't have a collision with the screen border anymore,
 rather to an instance of the `Block` class, that can be either a block in the middle of the game,
 or a block in the edge of the screen. However, the rule for changing the velocity remains the same,
 that is, if the ball hits a vertical edge of the block, the horizontal direction should change, and
@@ -164,7 +161,7 @@ During the game, there are going to be many objects a Ball can collide with. The
 class will be a collection of such things. The ball will know the game environment, and will
 use it to check for collisions and direct its movement.
 
-The GameEnvironment class should include the at least the following methods:
+The GameEnvironment class should include at least the following methods:
 
 ```java
 public class GameEnvironment {
