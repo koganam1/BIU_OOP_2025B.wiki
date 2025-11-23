@@ -25,7 +25,7 @@ Very briefly, an interface is a contract between a class and a user.
 
 When we say: "The interface Y has methods A,B,C" it means that the name Y defines a list of methods and their signatures (parameter types and return types).
 
-When we say: "class X implements interface Y" it means that the class must have the methods defined by interface Y (in our case, the methods A,B,C). The class must also declare that it is implementing the interface.
+When we say: "class X implements interface Y" it means that the class must implement the methods defined by interface Y (in our case, the methods A,B,C). The class must also declare that it is implementing the interface.
 
 For example:
 
@@ -115,8 +115,8 @@ life easier.
 
 ### The Collidable interface
 
-The `Collidable` interface will be used by things that can be collided with.
-In this assignment, this means the `Block`s and the `Paddle` (in order for the ball to bounce from
+The `Collidable` interface will be used by objects that can collide with things.
+In this assignment, this means the `Blocks` and the `Paddle` (for the ball to bounce from
 the edges of the screen, we will place large blocks there).
 What do we need to know about things we may collide with? First, we need to know
 their location and size (to know if we are colliding with them or not). Second, we need
@@ -396,7 +396,7 @@ public class Paddle implements Sprite, Collidable {
 
 How does the Paddle move? its `timePassed` method should check if the "left" or "right" keys are pressed, and if so move it accordingly.
 
-The paddle moves in a **circular fashion**, so that when it reaches the edge of the screen it moves to the other side.
+The paddle moves in a **circular fashion**, so that when it reaches the edge of the screen it moves to the other side. The paddle should move only while the corresponding arrow key is currently pressed. If the player releases the key, the paddle must stop immediately (no continuous movement after the key is released).
 
 ### Reading key presses
 
@@ -438,6 +438,9 @@ The paddle should hold a KeyboardSensor object, which should be passed to it upo
 
 Update the Game object to include also a user-controlled paddle, and make sure the ball bounces when it hits the paddle.
 
+### Edge case – ball and paddle overlap
+Your implementation must prevent situations where the ball gets “inside” the paddle or gets “stuck” to it. In particular, even if the paddle is moved into a ball that is already near the bottom of the screen, the ball must not be covered by the paddle or move together with it. After every collision and every movement of the paddle, the ball should end up clearly outside the paddle and continue its motion normally (for example, above the paddle with an updated velocity). Animations where the paddle appears to “eat” the ball or where the ball remains glued to the paddle will be considered incorrect.
+
 ## Part 4 -- putting it all together
 
 Create a class file called `Ass3Game` with a main method that does the following:
@@ -446,16 +449,16 @@ Create a class file called `Ass3Game` with a main method that does the following
 -   The game should include a paddle (which is controlled by the left and right arrows), **two** balls, and blocks.
 -   The blocks should be arranged in a pattern following the image below.
     The exact sizes and colors are not important, but choose reasonable sizes and make each row a different color.
-    Also, ignore the numbers and `X` in the blocks.
 -   The balls should never leave the screen, it's your responsibility to ensure this never happens. Hint: there is a simple way to do this.
 
-![ass3game](https://github.com/koganam1/BIU_OOP_2025A/blob/main/ass3/arkanoid-ass3_new.png)
+![ass3game](https://github.com/koganam1/BIU_OOP_2025A/blob/main/ass3/arkanoid-ass3.png)
 
 ## What to submit:
 
 Your submission should include all the classes and interfaces described above. Since this assigment is based
 on the previous one, you also need to submit the classes like `Point`, `Line`, etc you developed in `Ass2`.
-On the other hand, don't submit classes unrelated to this assignment such as `MultipleBouncingBallsAnimation`.
+On the other hand, don't submit classes unrelated to this assignment such as `MultipleBouncingBallsAnimation`. 
+As always, you should follow the general submission instructions for this course.
 
 ## Several End Notes
 
@@ -464,5 +467,7 @@ On the other hand, don't submit classes unrelated to this assignment such as `Mu
 -   You are allowed to add fields, methods, classes, interfaces to your project.
 -   You are allowed to use all the packages of the standard Java library except the `java.awt.geom.Line2D` class.
 -   You are not allowed to use the function `instanceof`.
-
-Like in the previous assignment, it is OK to have the `hashCode` checkstyle error.
+-   It is allowed to change methods and method signatures from Assignment 2 when needed.
+You may modify, remove, or extend methods from your previous implementation as long as the final code for Assignment 3 implements everything required here and behaves correctly.
+-   Like in the previous assignment, it is OK to have the `hashCode` checkstyle error.
+-   Don't forget Javadoc.
