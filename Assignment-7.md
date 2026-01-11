@@ -96,7 +96,7 @@ if __name__ == "__main__":
 You may use [this](https://www.geeksforgeeks.org/python-gui-tkinter/#tkinter-widget) website to learn more about the Tkinter module
 or visit the official documentation [here](https://docs.python.org/3/library/tkinter.html)
 
-## How to Approach
+## How to Get Started
 
 ### • Game Setup
 - Create a GUI window using the Tkinter module.
@@ -135,7 +135,7 @@ or visit the official documentation [here](https://docs.python.org/3/library/tki
 ## Final Instructions
 In this assignment, you are free to implement your code however you want — there are no restrictions as long as it follows the logic described above. The only file you must have is `main.py` (you may have other auxiliary files if you want). Executing `main.py` with no command line arguments will run your program.
 
-The above approach is a suggestion, and you may choose a different one. You may import any module that ships with the Python standard library. The only strict requirement for graphics is that the UI be built in **Tkinter**.
+The above approach is a suggestion, and you may choose a different one. You may import any module that ships with the Python standard library. Other libraries are not allowed. The only strict requirement for graphics is that the UI be built in **Tkinter**.
 
 
 To see the solution in action, download and run the appropriate executable: [minesweeper_win.exe](https://github.com/koganam1/BIU_OOP_2025B/blob/main/ass7/execution%20examples/minesweeper_win.exe) for Windows, or [minesweeper_linux](https://github.com/koganam1/BIU_OOP_2025B/blob/main/ass7/execution%20examples/minesweeper_linux) for Mac/Linux.
@@ -160,6 +160,7 @@ Cosmetic differences such as colour scheme, button dimensions, or overall window
 - You may assume the number of mines is smaller than the total number of cells on the board.
 - You may also assume both the board size and the mine count entered by the user are **positive integers**.
 - A revealed cell should look different from an unrevealed cell. Make the color slightly different.
+- It's fine if your code doesn't handle very large grids. It just needs to work for any grid size that the provided executables support.
 - Platform-specific behaviour note - 
 Tkinter sits on top of the underlying Tk libraries, which delegate many details—widget sizing, default fonts, DPI scaling, mouse-button numbering, and even right-click gestures—to the operating-system tool-kit (WinAPI on Windows, X11/Wayland on Linux, Aqua on macOS).
 Because of these native differences the same Python source may look or react slightly differently on mac/Linux versus Windows. These variations rarely affect your game logic but can change the user experience enough to matter when the grader runs your program.
@@ -243,6 +244,6 @@ When you reveal all the non-bombed cells:
 
 ## Submission Guidelines
 - For this exercise, Checkstyle will not be applied. You will not be penalized for spacing, brace placement, or other style-guide deviations.
-- Submit all your code including the main.py file under a zipped file named ass7.zip. Please submit your project in the matching submission slot - ass7_win for Windows builds and ass7_linux for macOS/Linux builds.
+- Submit all your code including the main.py file under a zipped file named ass7.zip. Your zip file should contain only .py files. Please submit your project in the matching submission slot - ex7_win for Windows builds and ex7_linux for macOS/Linux builds.
 
 # Good Luck!
